@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+instance/
+.env
+*.pyc
+/crop_dataset
+/uploads
+/model_trial
+*.keras
+*.pth
+model/*.zip 
+model/*.zip 
+*.h5 
+*.pt 
